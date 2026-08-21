@@ -93,16 +93,7 @@ A JavaScript-based application exploring real-time video communication and inter
 
 `JavaScript` `Real-Time Communication`
 
-## GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KrishRadadiya2583&show_icons=true&theme=github_dark&hide_border=true" alt="Krish's GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishRadadiya2583&layout=compact&theme=github_dark&hide_border=true" alt="Krish's most used languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KrishRadadiya2583&theme=github-dark-blue&hide_border=true" alt="Krish's GitHub contribution streak">
-</p>
 
 ## Let's Connect
 
